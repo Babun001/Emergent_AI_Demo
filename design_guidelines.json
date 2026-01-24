@@ -1,0 +1,172 @@
+{
+  "brand_identity": {
+    "name": "Solstice",
+    "archetype": "The Performance Pro (Engineering) + Organic (Sustainability)",
+    "emotional_tone": "Precision, Trust, Clarity, Sustainability",
+    "visual_style": "Clean Modern Light, High Density Data, Glassmorphism Overlays"
+  },
+  "typography": {
+    "font_family": {
+      "headings": "Manrope, sans-serif",
+      "body": "Inter, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "weights": {
+      "light": 300,
+      "regular": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700,
+      "black": 900
+    },
+    "scale": {
+      "h1": "text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight",
+      "h2": "text-3xl md:text-4xl font-semibold tracking-tight",
+      "h3": "text-2xl font-semibold tracking-tight",
+      "h4": "text-xl font-semibold",
+      "body_large": "text-lg leading-relaxed",
+      "body_default": "text-base leading-relaxed",
+      "body_small": "text-sm leading-normal",
+      "caption": "text-xs text-muted-foreground uppercase tracking-wider"
+    },
+    "import_url": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@300;400;500;600;700;800&display=swap"
+  },
+  "colors": {
+    "theme": "light",
+    "palette": {
+      "primary": {
+        "DEFAULT": "#0F172A",
+        "foreground": "#F8FAFC",
+        "description": "Deep Slate Blue - Engineering Trust"
+      },
+      "secondary": {
+        "DEFAULT": "#F97316",
+        "foreground": "#FFFFFF",
+        "description": "Solar Orange - Energy & Action"
+      },
+      "accent": {
+        "DEFAULT": "#F1F5F9",
+        "foreground": "#0F172A",
+        "description": "Light Slate - Subtle Interactions"
+      },
+      "background": {
+        "DEFAULT": "#FFFFFF",
+        "alt": "#F8FAFC",
+        "dark": "#020617"
+      },
+      "surface": {
+        "card": "#FFFFFF",
+        "popover": "#FFFFFF",
+        "overlay": "rgba(255, 255, 255, 0.8)"
+      },
+      "status": {
+        "success": "#10B981",
+        "warning": "#F59E0B",
+        "error": "#EF4444",
+        "info": "#3B82F6"
+      },
+      "border": "#E2E8F0",
+      "muted": "#64748B"
+    }
+  },
+  "layout_system": {
+    "spacing_scale": "p-1, p-2, p-4, p-6, p-8, p-12, p-16, p-24, p-32",
+    "container_padding": "px-4 md:px-8 lg:px-12",
+    "grids": {
+      "marketing": "grid grid-cols-1 md:grid-cols-12 gap-8",
+      "dashboard": "grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6",
+      "form": "grid grid-cols-1 md:grid-cols-2 gap-6"
+    },
+    "border_radius": {
+      "default": "rounded-lg",
+      "card": "rounded-xl",
+      "button": "rounded-md",
+      "pill": "rounded-full"
+    }
+  },
+  "component_styles": {
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 shadow-sm h-10 px-6 font-medium transition-all active:scale-95",
+      "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/90 shadow-sm h-10 px-6 font-medium transition-all active:scale-95",
+      "outline": "border border-input bg-background hover:bg-accent hover:text-accent-foreground h-10 px-6 font-medium transition-all",
+      "ghost": "hover:bg-accent hover:text-accent-foreground h-10 px-4 font-medium transition-all",
+      "link": "text-primary underline-offset-4 hover:underline h-10 px-0"
+    },
+    "cards": {
+      "default": "bg-card text-card-foreground rounded-xl border border-border shadow-sm hover:shadow-md transition-shadow duration-200",
+      "glass": "bg-white/70 backdrop-blur-xl border border-white/20 shadow-lg rounded-xl",
+      "flat": "bg-slate-50 border border-transparent rounded-lg"
+    },
+    "inputs": {
+      "default": "flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+    },
+    "maps": {
+      "container": "relative w-full h-full rounded-xl overflow-hidden border border-border",
+      "overlay_panel": "absolute top-4 left-4 z-10 bg-white/90 backdrop-blur-md p-4 rounded-lg shadow-lg border border-border/50 w-80"
+    }
+  },
+  "visual_enhancers": {
+    "shadows": {
+      "soft": "shadow-[0_2px_8px_rgba(0,0,0,0.04)]",
+      "medium": "shadow-[0_8px_24px_rgba(0,0,0,0.08)]",
+      "glow": "shadow-[0_0_16px_rgba(249,115,22,0.3)]"
+    },
+    "gradients": {
+      "hero": "bg-gradient-to-br from-slate-50 to-slate-100",
+      "accent": "bg-gradient-to-r from-orange-500 to-amber-500"
+    },
+    "textures": {
+      "noise": "bg-[url('/noise.png')] opacity-5 mix-blend-overlay"
+    }
+  },
+  "image_assets": {
+    "satellite_mockups": [
+      {
+        "url": "https://images.unsplash.com/photo-1758304481667-71d545c91241?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwxfHxpbmR1c3RyaWFsJTIwd2FyZWhvdXNlJTIwcm9vZnRvcCUyMGFlcmlhbCUyMHZpZXd8ZW58MHx8fHwxNzY5MjUwNzE5fDA&ixlib=rb-4.1.0&q=85",
+        "alt": "Industrial Warehouse Rooftop Aerial View",
+        "category": "ai_scanner"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1758304481470-033144637e03?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzZ8MHwxfHNlYXJjaHwyfHxpbmR1c3RyaWFsJTIwd2FyZWhvdXNlJTIwcm9vZnRvcCUyMGFlcmlhbCUyMHZpZXd8ZW58MHx8fHwxNzY5MjUwNzE5fDA&ixlib=rb-4.1.0&q=85",
+        "alt": "Commercial Complex Rooftop",
+        "category": "ai_scanner"
+      }
+    ],
+    "marketing": [
+      {
+        "url": "https://images.pexels.com/photos/9875418/pexels-photo-9875418.jpeg",
+        "alt": "Solar Panel Installation",
+        "category": "hero"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1659353587228-5dbbebb5d98f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MDV8MHwxfHNlYXJjaHwxfHxlbmdpbmVlciUyMGNvbnN0cnVjdGlvbiUyMHNpdGUlMjB0YWJsZXR8ZW58MHx8fHwxNzY5MjUwNzI0fDA&ixlib=rb-4.1.0&q=85",
+        "alt": "Engineer with Tablet",
+        "category": "partners"
+      }
+    ]
+  },
+  "libraries": {
+    "charts": "recharts",
+    "maps": "react-map-gl or leaflet (mock with static images for MVP if needed)",
+    "icons": "lucide-react",
+    "animations": "framer-motion",
+    "ui_framework": "shadcn/ui"
+  },
+  "instructions_to_main_agent": {
+    "general": "Follow the 'Clean Modern Light' theme strictly. Use the defined color palette. Do not invent new colors. Use Shadcn components for all interactive elements but customize them with the classes defined in 'component_styles'.",
+    "dashboard": "Use the 'Bento' grid layout. Keep density high but readable. Use white cards with subtle borders on a light grey background (#F8FAFC).",
+    "ai_scanner": "This is the core feature. It should look like a 'Mission Control'. Use a full-screen map background. Overlay floating glass panels for controls (left) and results (right). Use the 'satellite_mockups' images to simulate the scanning process.",
+    "engineering_tool": "Use a technical, CAD-like aesthetic. Use 'JetBrains Mono' for all numerical data. Use high contrast borders.",
+    "marketing_page": "Use large typography (Manrope). Use the 'marketing' images. Focus on trust and ROI.",
+    "accessibility": "Ensure all text meets WCAG AA contrast ratios. Use 'data-testid' on all interactive elements."
+  },
+  "universal_guidelines": [
+    "Do not use generic centered layouts.",
+    "Create depth through layered design elements (z-index).",
+    "Use glassmorphism effects for overlays.",
+    "Every interaction needs micro-animations.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "Never use AI assistant Emoji characters.",
+    "Use 'sonner' for toasts."
+  ]
+}
