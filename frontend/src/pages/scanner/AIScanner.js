@@ -65,7 +65,7 @@ const AIScanner = () => {
     }
   };
 
-  const useMockImage = (url) => {
+  const selectMockImage = (url) => {
     setImagePreview(url);
     setImageBase64(null); // Will use URL-based analysis
   };
@@ -211,7 +211,7 @@ const AIScanner = () => {
                       <div
                         key={i}
                         className="relative rounded-lg overflow-hidden cursor-pointer hover:ring-2 hover:ring-orange-400 transition-all"
-                        onClick={() => useMockImage(url)}
+                        onClick={() => selectMockImage(url)}
                         data-testid={`mock-image-${i}`}
                       >
                         <img src={url} alt={`Sample ${i + 1}`} className="w-full h-32 object-cover" />
