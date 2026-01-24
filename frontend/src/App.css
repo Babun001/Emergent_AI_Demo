@@ -1,34 +1,172 @@
-.App-logo {
-    height: 40vmin;
-    pointer-events: none;
+/* Solstice Solar Platform - Global Styles */
+
+/* Map container styles */
+.map-container {
+    @apply relative w-full h-full rounded-xl overflow-hidden border border-slate-200;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-    .App-logo {
-        animation: App-logo-spin infinite 20s linear;
-    }
+.map-overlay {
+    @apply absolute z-10 bg-white/90 backdrop-blur-md p-4 rounded-lg shadow-lg border border-slate-200/50;
 }
 
-.App-header {
-    background-color: #0f0f10;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-size: calc(10px + 2vmin);
-    color: white;
+/* Dashboard grid layouts */
+.dashboard-grid {
+    @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6;
 }
 
-.App-link {
-    color: #61dafb;
+.bento-grid {
+    @apply grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6;
 }
 
-@keyframes App-logo-spin {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
-    }
+/* Card hover effects */
+.card-interactive {
+    @apply transition-all duration-200 hover:shadow-md hover:-translate-y-0.5;
+}
+
+/* Status badges */
+.status-badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+}
+
+.status-new {
+    @apply bg-blue-100 text-blue-800;
+}
+
+.status-in-progress {
+    @apply bg-yellow-100 text-yellow-800;
+}
+
+.status-completed {
+    @apply bg-green-100 text-green-800;
+}
+
+.status-blocked {
+    @apply bg-red-100 text-red-800;
+}
+
+/* Priority indicators */
+.priority-high {
+    @apply border-l-4 border-red-500;
+}
+
+.priority-medium {
+    @apply border-l-4 border-yellow-500;
+}
+
+.priority-low {
+    @apply border-l-4 border-green-500;
+}
+
+/* Navigation active state */
+.nav-link {
+    @apply flex items-center gap-3 px-4 py-3 rounded-lg text-slate-600 hover:bg-slate-100 hover:text-slate-900 transition-colors;
+}
+
+.nav-link-active {
+    @apply bg-slate-100 text-slate-900 font-medium;
+}
+
+/* Data table styles */
+.data-table {
+    @apply w-full text-sm;
+}
+
+.data-table th {
+    @apply text-left font-medium text-slate-500 uppercase tracking-wider py-3 px-4 bg-slate-50;
+}
+
+.data-table td {
+    @apply py-4 px-4 border-b border-slate-100;
+}
+
+.data-table tr:hover {
+    @apply bg-slate-50;
+}
+
+/* Form styles */
+.form-section {
+    @apply space-y-6 p-6 bg-white rounded-xl border border-slate-200;
+}
+
+.form-group {
+    @apply space-y-2;
+}
+
+.form-label {
+    @apply block text-sm font-medium text-slate-700;
+}
+
+/* Metric cards */
+.metric-card {
+    @apply bg-white rounded-xl border border-slate-200 p-6 space-y-2;
+}
+
+.metric-value {
+    @apply text-3xl font-bold text-slate-900 font-mono;
+}
+
+.metric-label {
+    @apply text-sm text-slate-500;
+}
+
+.metric-change-positive {
+    @apply text-green-600 text-sm font-medium;
+}
+
+.metric-change-negative {
+    @apply text-red-600 text-sm font-medium;
+}
+
+/* Solar panel visualization */
+.solar-panel {
+    @apply bg-blue-600 rounded-sm;
+    aspect-ratio: 2/1;
+}
+
+.solar-grid {
+    @apply grid gap-1;
+    grid-template-columns: repeat(auto-fill, minmax(20px, 1fr));
+}
+
+/* AI Scanner specific */
+.scanner-overlay {
+    @apply absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-black/50;
+}
+
+.scan-line {
+    @apply absolute left-0 right-0 h-1 bg-gradient-to-r from-transparent via-orange-500 to-transparent;
+    animation: scan 2s ease-in-out infinite;
+}
+
+@keyframes scan {
+    0%, 100% { top: 0; opacity: 0; }
+    50% { opacity: 1; }
+    100% { top: 100%; }
+}
+
+/* Bill of Materials table */
+.bom-table {
+    @apply w-full font-mono text-sm;
+}
+
+.bom-table th {
+    @apply text-left py-2 px-3 bg-slate-800 text-slate-200 font-medium;
+}
+
+.bom-table td {
+    @apply py-2 px-3 border-b border-slate-700 text-slate-300;
+}
+
+/* Single Line Diagram placeholder */
+.sld-container {
+    @apply bg-slate-900 rounded-lg p-8 font-mono text-green-400 text-xs overflow-auto;
+}
+
+/* Rating stars */
+.rating-star {
+    @apply w-5 h-5 text-yellow-400 fill-current;
+}
+
+.rating-star-empty {
+    @apply w-5 h-5 text-slate-300 fill-current;
 }
